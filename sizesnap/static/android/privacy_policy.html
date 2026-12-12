@@ -20,6 +20,10 @@
   <p>SizeSnap stores projects, photos, documents, measurements, annotations, recordings, editing history and preferences on your device. Files may contain names, dates, addresses and embedded location metadata. Importing a file can create a separate local copy.</p>
   <p>You choose the files to open and where to export them. On Android 9 or earlier, saving to shared storage may require storage access. If you share, print or save to a cloud folder, the recipient or provider receives the content you select. Depending on your edition, device and settings, Android backup or device transfer may also copy app data.</p>
 
+  <h2>Optional WebDAV cloud sync</h2>
+  <p>When you choose Connect and sync, SizeSnap sends your login and app password or password over HTTPS to the WebDAV server you specify. It then syncs your active measurement documents, including annotations, attached media, saved locations and revision information. Sync may run in the background. Your provider or server administrator may be able to read this content. SizeSnap does not add end-to-end encryption to synced files.</p>
+  <p>SizeSnap stores your connection details encrypted on this device using Android Keystore. To stop syncing and remove the saved credentials, disconnect in Cloud sync on each device. Disconnecting leaves local documents and remote copies in place. Older revisions can remain on the server after you delete a document. To remove the entire cloud copy, disconnect all devices and delete the <code>JTMeasurer-sync-v1</code> folder in your storage account. Your provider’s retention and backup policies apply.</p>
+
   <h2>Optional features and permissions</h2>
   <ul>
     <li><strong>Camera and microphone.</strong> SizeSnap uses these to take photos and record video or audio when you choose those tools.</li>
